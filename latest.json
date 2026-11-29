@@ -1,31 +1,31 @@
 {
-  "version": "0.496.0",
+  "version": "0.497.0",
   "notes": "",
-  "pub_date": "2026-11-29T03:15:33.935Z",
+  "pub_date": "2026-11-29T17:30:11.107Z",
   "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MHYrQXZ6UTRtT0NFeGRqSkoraWVFeW9Rak45a1FhS1p5T2Z0OVRYSVlOLzdzbnVEc2VYeEFWRGJkRFF4S0huRFU1WmRxa3NUbmlLMUpwQmtkNkhXMlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIxNTg1CWZpbGU6dHdpbmVfMC40OTYuMF94NjQtc2V0dXAuZXhlCmt5U1dibGpLbUhyZldVZGs4Slp2UXIyL2Z0eTdEZjZxUmdjL2VVRkkxWWs0ZldjZkJKMVBDSlVGTDVvbElxSFRESmRzcEhTd21oSFExOTFKUXFiTUFnPT0K",
-      "url": "https://husync.github.io/download/releases/twine_0.496.0_x64-setup.exe"
-    },
-    "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MHYrQXZ6UTRtT0NFeGRqSkoraWVFeW9Rak45a1FhS1p5T2Z0OVRYSVlOLzdzbnVEc2VYeEFWRGJkRFF4S0huRFU1WmRxa3NUbmlLMUpwQmtkNkhXMlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIxNTg1CWZpbGU6dHdpbmVfMC40OTYuMF94NjQtc2V0dXAuZXhlCmt5U1dibGpLbUhyZldVZGs4Slp2UXIyL2Z0eTdEZjZxUmdjL2VVRkkxWWs0ZldjZkJKMVBDSlVGTDVvbElxSFRESmRzcEhTd21oSFExOTFKUXFiTUFnPT0K",
-      "url": "https://husync.github.io/download/releases/twine_0.496.0_x64-setup.exe"
-    },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MG8yTXZ3aHUzdllVK0ZoeHA2K1JnNTVjYmJLeFNpbHhCNUhCTE1QTFZScUNQMjk2RUZnQ2VSTHVQY2JDOWhNVmNaK3JoZ2YrcUZsSUQzQXhjVVd6emcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyMTI3CWZpbGU6dHdpbmUuYXBwLnRhci5negpJM2dUL3puSnZkN1lHKytGNU9YekZGc2pDckVhT0ROQ1N0djNEZC95clpCVmhpM3p3L0hPWThiUXVteGozTXpZbis0WkFHWkE2NDVxcTBRVE5NRGRDdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MHAzeE9mcTNJdVFrYkI0ajZCY3JWSEU2M1l5aWgvSkV5SFRMbmZjbHoxcFU2b2R0U2dCL2tZdDgzRVlGdEMzdHZTanJiOGs3OHJiKzB3L0ttaGtyaHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcyNTM1CWZpbGU6dHdpbmUuYXBwLnRhci5negpPcldIeC9ra1pObEJNSjNBVCtJRXJpeEY3SXNnTElWYllkSHBXbkFCdHUrenc1NlB3MnBIMVBiN0d6RFJCNmRoQjhYOHNMbUFOcGd0amxEaUozUFFBQT09Cg==",
       "url": "https://husync.github.io/download/releases/twine_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MG8yTXZ3aHUzdllVK0ZoeHA2K1JnNTVjYmJLeFNpbHhCNUhCTE1QTFZScUNQMjk2RUZnQ2VSTHVQY2JDOWhNVmNaK3JoZ2YrcUZsSUQzQXhjVVd6emcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyMTI3CWZpbGU6dHdpbmUuYXBwLnRhci5negpJM2dUL3puSnZkN1lHKytGNU9YekZGc2pDckVhT0ROQ1N0djNEZC95clpCVmhpM3p3L0hPWThiUXVteGozTXpZbis0WkFHWkE2NDVxcTBRVE5NRGRDdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MHAzeE9mcTNJdVFrYkI0ajZCY3JWSEU2M1l5aWgvSkV5SFRMbmZjbHoxcFU2b2R0U2dCL2tZdDgzRVlGdEMzdHZTanJiOGs3OHJiKzB3L0ttaGtyaHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcyNTM1CWZpbGU6dHdpbmUuYXBwLnRhci5negpPcldIeC9ra1pObEJNSjNBVCtJRXJpeEY3SXNnTElWYllkSHBXbkFCdHUrenc1NlB3MnBIMVBiN0d6RFJCNmRoQjhYOHNMbUFOcGd0amxEaUozUFFBQT09Cg==",
       "url": "https://husync.github.io/download/releases/twine_universal.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MG8yTXZ3aHUzdllVK0ZoeHA2K1JnNTVjYmJLeFNpbHhCNUhCTE1QTFZScUNQMjk2RUZnQ2VSTHVQY2JDOWhNVmNaK3JoZ2YrcUZsSUQzQXhjVVd6emcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyMTI3CWZpbGU6dHdpbmUuYXBwLnRhci5negpJM2dUL3puSnZkN1lHKytGNU9YekZGc2pDckVhT0ROQ1N0djNEZC95clpCVmhpM3p3L0hPWThiUXVteGozTXpZbis0WkFHWkE2NDVxcTBRVE5NRGRDdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MHAzeE9mcTNJdVFrYkI0ajZCY3JWSEU2M1l5aWgvSkV5SFRMbmZjbHoxcFU2b2R0U2dCL2tZdDgzRVlGdEMzdHZTanJiOGs3OHJiKzB3L0ttaGtyaHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcyNTM1CWZpbGU6dHdpbmUuYXBwLnRhci5negpPcldIeC9ra1pObEJNSjNBVCtJRXJpeEY3SXNnTElWYllkSHBXbkFCdHUrenc1NlB3MnBIMVBiN0d6RFJCNmRoQjhYOHNMbUFOcGd0amxEaUozUFFBQT09Cg==",
       "url": "https://husync.github.io/download/releases/twine_universal.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MG8yTXZ3aHUzdllVK0ZoeHA2K1JnNTVjYmJLeFNpbHhCNUhCTE1QTFZScUNQMjk2RUZnQ2VSTHVQY2JDOWhNVmNaK3JoZ2YrcUZsSUQzQXhjVVd6emcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyMTI3CWZpbGU6dHdpbmUuYXBwLnRhci5negpJM2dUL3puSnZkN1lHKytGNU9YekZGc2pDckVhT0ROQ1N0djNEZC95clpCVmhpM3p3L0hPWThiUXVteGozTXpZbis0WkFHWkE2NDVxcTBRVE5NRGRDdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MHAzeE9mcTNJdVFrYkI0ajZCY3JWSEU2M1l5aWgvSkV5SFRMbmZjbHoxcFU2b2R0U2dCL2tZdDgzRVlGdEMzdHZTanJiOGs3OHJiKzB3L0ttaGtyaHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcyNTM1CWZpbGU6dHdpbmUuYXBwLnRhci5negpPcldIeC9ra1pObEJNSjNBVCtJRXJpeEY3SXNnTElWYllkSHBXbkFCdHUrenc1NlB3MnBIMVBiN0d6RFJCNmRoQjhYOHNMbUFOcGd0amxEaUozUFFBQT09Cg==",
       "url": "https://husync.github.io/download/releases/twine_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MG5zQWJGd0RWeURiODllUXlvZnBNcVJvcWdzTnJubjBUVkpTOU5CMkJCT2laODRNcUp5ZW1ROUpiSmYyV0x1aWhqdU03dWtwL2toNll2ZkRnMWNPNWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTczNDA2CWZpbGU6dHdpbmVfMC40OTcuMF94NjQtc2V0dXAuZXhlCmppb2lIWEtsT2RVclI3dHZSYkFxQUFQSGxVbUNKcGxmYk5VOHJLUldLRmFEQmRmUEtSK1BTR1RPV215SjUwY1RzWm54bkl6dTNMRHZHUEFVTGZjTERnPT0K",
+      "url": "https://husync.github.io/download/releases/twine_0.497.0_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZDJiaXdCNGt0MG5zQWJGd0RWeURiODllUXlvZnBNcVJvcWdzTnJubjBUVkpTOU5CMkJCT2laODRNcUp5ZW1ROUpiSmYyV0x1aWhqdU03dWtwL2toNll2ZkRnMWNPNWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTczNDA2CWZpbGU6dHdpbmVfMC40OTcuMF94NjQtc2V0dXAuZXhlCmppb2lIWEtsT2RVclI3dHZSYkFxQUFQSGxVbUNKcGxmYk5VOHJLUldLRmFEQmRmUEtSK1BTR1RPV215SjUwY1RzWm54bkl6dTNMRHZHUEFVTGZjTERnPT0K",
+      "url": "https://husync.github.io/download/releases/twine_0.497.0_x64-setup.exe"
     }
   }
 }
